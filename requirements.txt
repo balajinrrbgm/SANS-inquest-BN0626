@@ -1,0 +1,9 @@
+# The Inquest core is pure standard library — no install required to run the
+# tribunal, benchmark, tests, or simulation-mode demo.
+#
+# Optional extras (install only if you want them):
+#   pip install "inquest-dfir[mcp]"        # expose the tribunal as an MCP server
+#   pip install "inquest-dfir[langgraph]"  # run on real LangGraph instead of the bundled engine
+mcp>=1.2.0          ; extra == "mcp"
+langgraph>=0.2.0    ; extra == "langgraph"
+pytest>=7.4         ; extra == "dev"

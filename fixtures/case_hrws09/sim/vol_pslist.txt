@@ -1,0 +1,8 @@
+PID,PPID,ImageFileName,Path,CreateTime,ExitTime
+4,0,System,,2026-06-01 08:55:00,
+388,4,smss.exe,C:\Windows\System32\smss.exe,2026-06-01 08:55:02,
+612,504,services.exe,C:\Windows\System32\services.exe,2026-06-01 08:55:05,
+988,612,svchost.exe,C:\Windows\System32\svchost.exe,2026-06-01 08:55:07,
+2104,1980,explorer.exe,C:\Windows\explorer.exe,2026-06-01 09:01:11,
+5012,612,svch0st.exe,C:\ProgramData\svch0st.exe,2026-06-01 09:15:31,
+6120,5012,rundll32.exe,C:\Windows\System32\rundll32.exe,2026-06-01 09:16:10,

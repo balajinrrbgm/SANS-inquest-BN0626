@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "inquest": {
+      "command": "inquest",
+      "args": ["serve", "--case-dir", "fixtures/case_hrws09"],
+      "env": {},
+      "description": "Inquest — an adversarial multi-agent DFIR tribunal. Specialist agents investigate disk/memory/logs in isolation; a Skeptic cross-examines every claim and a judge can remand for deeper analysis. Exposes only read-only investigation tools (no shell, no write, no network), so evidence spoliation is architecturally impossible."
+    }
+  }
+}

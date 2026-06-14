@@ -1,0 +1,5 @@
+TimeCreated,EventId,Channel,Computer,MapDescription,NewProcessName,ParentProcessName,CommandLine,LogonType,IpAddress,TargetUserName
+2026-06-01 09:12:55,4688,Security,HRWS09,A new process has been created,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE,powershell.exe -nop -w hidden -enc SQBFAFgAKABuAGUAdwAtAG8AYgBqAGUAYwB0...,2,10.0.0.37,jdoe
+2026-06-01 09:15:27,4688,Security,HRWS09,A new process has been created,C:\ProgramData\svch0st.exe,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,svch0st.exe,2,10.0.0.37,jdoe
+2026-06-01 09:18:03,4698,Security,HRWS09,A scheduled task was created: \Microsoft\Windows\WindowsHealthService,,,Task: WindowsHealthService Action: C:\ProgramData\svch0st.exe,,,jdoe
+2026-06-01 09:40:01,4688,Security,HRWS09,A new process has been created,C:\ProgramData\m.exe,C:\ProgramData\svch0st.exe,m.exe -o creds.txt,2,10.0.0.37,jdoe

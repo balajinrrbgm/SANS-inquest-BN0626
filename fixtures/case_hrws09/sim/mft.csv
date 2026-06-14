@@ -1,0 +1,6 @@
+FullPath,FileName,ParentPath,IsDirectory,Extension,Created0x10,Created0x30,LastModified0x10,FileSize
+C:\ProgramData\svch0st.exe,svch0st.exe,C:\ProgramData,False,.exe,2020-01-05 02:11:09,2026-06-01 09:15:28,2026-06-01 09:15:28,245760
+C:\ProgramData\m.exe,m.exe,C:\ProgramData,False,.exe,2026-06-01 09:39:50,2026-06-01 09:39:50,2026-06-01 09:39:50,1290240
+C:\Windows\System32\svchost.exe,svchost.exe,C:\Windows\System32,False,.exe,2021-03-10 04:22:00,2021-03-10 04:22:00,2021-03-10 04:22:00,55320
+C:\Windows\System32\rundll32.exe,rundll32.exe,C:\Windows\System32,False,.exe,2021-03-10 04:22:00,2021-03-10 04:22:00,2021-03-10 04:22:00,71680
+C:\Users\jdoe\Documents\Statement_Q2.docm,Statement_Q2.docm,C:\Users\jdoe\Documents,False,.docm,2026-06-01 09:11:40,2026-06-01 09:11:40,2026-06-01 09:12:55,52144

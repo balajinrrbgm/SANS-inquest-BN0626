@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inquest-dfir"
+version = "0.1.0"
+description = "Adversarial multi-agent DFIR tribunal for Protocol SIFT — investigators propose, a Skeptic cross-examines, an Adjudicator rules."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Inquest contributors" }]
+keywords = ["dfir", "incident-response", "mcp", "multi-agent", "forensics", "sift", "langgraph"]
+dependencies = []
+
+[project.optional-dependencies]
+# Real Model Context Protocol transport (optional — the core runs without it).
+mcp = ["mcp>=1.2.0"]
+# Optional real LangGraph orchestration adapter (the bundled engine is dependency-free).
+langgraph = ["langgraph>=0.2.0"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+inquest = "inquest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]

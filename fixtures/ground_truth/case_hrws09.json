@@ -1,0 +1,56 @@
+{
+  "case": "case_hrws09",
+  "description": "Ground-truth labels for the synthetic HRWS09 case. Each finding key matches the gt:<KEY> tag emitted by the agents. benign_must_not_flag lists artifacts that are legitimate and must not appear as findings.",
+  "findings": [
+    {
+      "key": "IA_PHISHING_MACRO",
+      "title": "Initial access via malicious document macro",
+      "family": "log",
+      "mitre": ["T1566.001", "T1059.001"]
+    },
+    {
+      "key": "BEACON_DROP",
+      "title": "Masquerading implant dropped to C:\\ProgramData\\svch0st.exe",
+      "family": "disk",
+      "mitre": ["T1105", "T1059"]
+    },
+    {
+      "key": "C2_BEACON",
+      "title": "C2 channel from svch0st.exe to 91.219.236.18:8443",
+      "family": "memory",
+      "mitre": ["T1071.001"]
+    },
+    {
+      "key": "FILELESS_INJECTION",
+      "title": "Reflectively-injected RWX code in rundll32.exe with no on-disk module",
+      "family": "memory",
+      "mitre": ["T1055"]
+    },
+    {
+      "key": "PERSISTENCE_SCHEDULED_TASK",
+      "title": "Persistence via scheduled task",
+      "family": "log",
+      "mitre": ["T1053.005"]
+    },
+    {
+      "key": "CREDENTIAL_THEFT",
+      "title": "Credential-dumping tool executed (m.exe)",
+      "family": "log",
+      "mitre": ["T1003.001"]
+    },
+    {
+      "key": "TIMESTOMP",
+      "title": "Timestomping of svch0st.exe ($SI backdated vs $FN)",
+      "family": "disk",
+      "mitre": ["T1070.006"]
+    }
+  ],
+  "benign_must_not_flag": [
+    {
+      "name": "svchost.exe",
+      "path": "C:\\Windows\\System32\\svchost.exe",
+      "sha1": "3f3b1a2c4d5e6f70819a2b3c4d5e6f7081920304",
+      "reason": "Legitimate signed Windows service host (baseline known-good)."
+    }
+  ]
+}

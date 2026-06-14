@@ -1,0 +1,3 @@
+PID,Process,Protection,Notes
+6120,rundll32.exe,PAGE_EXECUTE_READWRITE,Injected PE header (MZ) at private region; reflectively loaded with no backing DLL on disk
+988,svchost.exe,PAGE_READONLY,Normal mapped image section

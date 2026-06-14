@@ -1,0 +1,4 @@
+Proto,LocalAddr,LocalPort,ForeignAddr,ForeignPort,State,PID,Owner
+TCPv4,10.0.0.37,49788,91.219.236.18,8443,ESTABLISHED,5012,svch0st.exe
+TCPv4,0.0.0.0,445,0.0.0.0,0,LISTENING,4,System
+TCPv4,10.0.0.37,139,0.0.0.0,0,LISTENING,612,services.exe

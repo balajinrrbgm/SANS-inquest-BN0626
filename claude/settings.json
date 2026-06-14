@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__inquest__run_investigation",
+      "mcp__inquest__list_findings",
+      "mcp__inquest__get_transcript"
+    ],
+    "deny": [
+      "Bash",
+      "Write",
+      "Edit"
+    ]
+  }
+}

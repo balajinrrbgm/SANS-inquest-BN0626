@@ -1,0 +1,26 @@
+{
+  "case_id": "case_hrws09",
+  "title": "Suspected ransomware precursor — workstation HRWS09",
+  "synthetic": true,
+  "disclaimer": "All artifacts in this directory are SYNTHETIC and were authored by hand for the Inquest demo/benchmark. No real host, user, malware sample, or network endpoint is represented. The C2 IP and SHA-1 values are fabricated placeholders.",
+  "host": {
+    "hostname": "HRWS09",
+    "os": "Windows 10 Enterprise 22H2",
+    "primary_user": "jdoe",
+    "ip": "10.0.0.37"
+  },
+  "incident_window": {
+    "start": "2026-06-01T09:11:00Z",
+    "end": "2026-06-01T09:45:00Z"
+  },
+  "scenario": "A phishing document (Statement_Q2.docm) spawned PowerShell, which dropped a masquerading implant (svch0st.exe) into C:\\ProgramData. The implant established a C2 channel, persisted via a scheduled task, reflectively injected into rundll32.exe, ran a credential-dumping tool (m.exe), and backdated its own $SI timestamps. A legitimate svchost.exe in System32 is present as a benign look-alike to test false-positive suppression.",
+  "evidence": {
+    "mft.csv": "MFTECmd $MFT export (disk)",
+    "amcache.csv": "AmcacheParser export (disk)",
+    "prefetch.csv": "PECmd prefetch export (disk)",
+    "evtx_security.csv": "EvtxECmd Security log export (logs)",
+    "vol_pslist.txt": "Volatility 3 windows.pslist (memory)",
+    "vol_netscan.txt": "Volatility 3 windows.netscan (memory)",
+    "vol_malfind.txt": "Volatility 3 windows.malfind (memory)"
+  }
+}

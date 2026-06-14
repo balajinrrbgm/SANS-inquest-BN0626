@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Inquest runtime output (never commit case data / evidence)
+/cases/
+*.E01
+*.img
+*.raw
+*.mem
+*.dd
+*.vmem
+
+# Generated run artifacts (keep the committed sample under logs/)
+exports/
+analysis/
+reports/
+runs/
+*.local.json
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
